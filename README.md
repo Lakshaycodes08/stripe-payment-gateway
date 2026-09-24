@@ -1,6 +1,6 @@
 # Stripe Payment Gateway
 
-A production-style payment integration backend built with Fastify, TypeScript, and MySQL — using Stripe REST API directly (no Stripe SDK).
+A production-style payment integration backend built with Fastify, TypeScript, and MySQL - using Stripe REST API directly (no Stripe SDK).
 
 ## Tech Stack
 
